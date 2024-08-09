@@ -39,3 +39,6 @@ This project is a WIP, some screenshots may (more like will) be outdated.
 ### Execute (SQLite submodule)
 Multi-result set for multi-query execution, the first query was invalid (no such column: name)
 ![SQLite.Execute](https://i.imgur.com/LkriiF9.png)
+
+#Errors Module
+![Errors](https://i.imgur.com/w7Vc0Nu.png)
